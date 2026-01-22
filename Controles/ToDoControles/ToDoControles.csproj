@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Models\Core\ToDo.Application\ToDo.Application.csproj" />
+    <ProjectReference Include="..\..\View\ToDoView\ToDoView.csproj" />
+  </ItemGroup>
+
+</Project>

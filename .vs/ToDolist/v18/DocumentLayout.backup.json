@@ -1,0 +1,1189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF14F836-932F-459B-AF66-9F462FFF897F}|View\\ToDoView\\ToDoView.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\view\\todoview\\abstraction\\view\\itaskview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF14F836-932F-459B-AF66-9F462FFF897F}|View\\ToDoView\\ToDoView.csproj|solutionrelative:view\\todoview\\abstraction\\view\\itaskview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\forms\\taskforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\forms\\taskforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\todowinforms\\forms\\taskforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\forms\\taskforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\features\\taskgetallfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\features\\taskgetallfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\abstractions\\features\\itaskgetallfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\abstractions\\features\\itaskgetallfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\control\\taskcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\control\\taskcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\forms\\taskforms.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\forms\\taskforms.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3D5C312-AEE6-490A-9EAC-CC699588AEB4}|Models\\Core\\ToDo.Domain\\ToDo.Domain.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.domain\\entity\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3D5C312-AEE6-490A-9EAC-CC699588AEB4}|Models\\Core\\ToDo.Domain\\ToDo.Domain.csproj|solutionrelative:models\\core\\todo.domain\\entity\\taskentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\forms\\editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\forms\\editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\todowinforms\\control\\taskcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\control\\taskcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\forms\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\forms\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\startup\\servicesstartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\startup\\servicesstartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\startup\\startupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\startup\\startupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\startup\\viewstartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\startup\\viewstartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\control\\taskcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\control\\taskcontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\forms\\editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\forms\\editform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\forms\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\forms\\addform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\forms\\addform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\forms\\addform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\features\\taskcreatefeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\features\\taskcreatefeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\abstractions\\features\\itaskcreatefeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\abstractions\\features\\itaskcreatefeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B2E16C-3102-9851-68DC-AFBEEFFF792F}|Results\\Results.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\results\\resultt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57B2E16C-3102-9851-68DC-AFBEEFFF792F}|Results\\Results.csproj|solutionrelative:results\\resultt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\factories\\taskfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\factories\\taskfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\servises\\taskgetall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\servises\\taskgetall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\abstractions\\services\\itaskgetall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\abstractions\\services\\itaskgetall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B2E16C-3102-9851-68DC-AFBEEFFF792F}|Results\\Results.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\results\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57B2E16C-3102-9851-68DC-AFBEEFFF792F}|Results\\Results.csproj|solutionrelative:results\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\features\\resulthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\features\\resulthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B2E16C-3102-9851-68DC-AFBEEFFF792F}|Results\\Results.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\results\\resulterror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57B2E16C-3102-9851-68DC-AFBEEFFF792F}|Results\\Results.csproj|solutionrelative:results\\resulterror.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFEA0B36-674E-4168-BBE3-11F203EE9B76}|Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\infrostryctyr\\todopersistence\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFEA0B36-674E-4168-BBE3-11F203EE9B76}|Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj|solutionrelative:models\\infrostryctyr\\todopersistence\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFEA0B36-674E-4168-BBE3-11F203EE9B76}|Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\infrostryctyr\\todopersistence\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFEA0B36-674E-4168-BBE3-11F203EE9B76}|Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj|solutionrelative:models\\infrostryctyr\\todopersistence\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B2E16C-3102-9851-68DC-AFBEEFFF792F}|Results\\Results.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\results\\resulterrortypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57B2E16C-3102-9851-68DC-AFBEEFFF792F}|Results\\Results.csproj|solutionrelative:results\\resulterrortypes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\abstractions\\factories\\itaskfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\abstractions\\factories\\itaskfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\applicationupseting.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\applicationupseting.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\startup\\repositorystartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\startup\\repositorystartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\startup\\factoriesstartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\startup\\factoriesstartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\startup\\featurestartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\startup\\featurestartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\todowinforms\\startup\\providerstartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E1205F7-0258-4BF4-BAC7-E6333FE58310}|ToDoWinForms\\ToDoWinForms.csproj|solutionrelative:todowinforms\\startup\\providerstartupextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF14F836-932F-459B-AF66-9F462FFF897F}|View\\ToDoView\\ToDoView.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\view\\todoview\\abstraction\\delegates\\taskcheckiscompliteddelegated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF14F836-932F-459B-AF66-9F462FFF897F}|View\\ToDoView\\ToDoView.csproj|solutionrelative:view\\todoview\\abstraction\\delegates\\taskcheckiscompliteddelegated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF14F836-932F-459B-AF66-9F462FFF897F}|View\\ToDoView\\ToDoView.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\view\\todoview\\abstraction\\delegates\\taskdeleteddelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF14F836-932F-459B-AF66-9F462FFF897F}|View\\ToDoView\\ToDoView.csproj|solutionrelative:view\\todoview\\abstraction\\delegates\\taskdeleteddelegate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF14F836-932F-459B-AF66-9F462FFF897F}|View\\ToDoView\\ToDoView.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\view\\todoview\\abstraction\\delegates\\taskeditclickeddelegated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF14F836-932F-459B-AF66-9F462FFF897F}|View\\ToDoView\\ToDoView.csproj|solutionrelative:view\\todoview\\abstraction\\delegates\\taskeditclickeddelegated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\exeptions\\notfoundedapplicationexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\exeptions\\notfoundedapplicationexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\servises\\taskchangereadly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\servises\\taskchangereadly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57B2E16C-3102-9851-68DC-AFBEEFFF792F}|Results\\Results.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\results\\resultexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57B2E16C-3102-9851-68DC-AFBEEFFF792F}|Results\\Results.csproj|solutionrelative:results\\resultexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\servises\\taskupdatingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\servises\\taskupdatingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\abstractions\\repositories\\itaskrepositori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\abstractions\\repositories\\itaskrepositori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\servises\\taskdeletionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\servises\\taskdeletionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\servises\\taskdelited.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\servises\\taskdelited.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\abstractions\\services\\itaskchangereadly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\abstractions\\services\\itaskchangereadly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFEA0B36-674E-4168-BBE3-11F203EE9B76}|Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\infrostryctyr\\todopersistence\\contexts\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFEA0B36-674E-4168-BBE3-11F203EE9B76}|Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj|solutionrelative:models\\infrostryctyr\\todopersistence\\contexts\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\servises\\taskcreationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\servises\\taskcreationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\abstractions\\services\\itaskupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\abstractions\\services\\itaskupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\abstractions\\services\\itaskcreationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\abstractions\\services\\itaskcreationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\abstractions\\services\\itaskdelited.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\abstractions\\services\\itaskdelited.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3D5C312-AEE6-490A-9EAC-CC699588AEB4}|Models\\Core\\ToDo.Domain\\ToDo.Domain.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.domain\\exeption\\domainexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3D5C312-AEE6-490A-9EAC-CC699588AEB4}|Models\\Core\\ToDo.Domain\\ToDo.Domain.csproj|solutionrelative:models\\core\\todo.domain\\exeption\\domainexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\ddd\\primitives\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|solutionrelative:ddd\\primitives\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\ddd\\primitives\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|solutionrelative:ddd\\primitives\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\ddd\\primitives\\aggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|solutionrelative:ddd\\primitives\\aggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\ddd\\events\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|solutionrelative:ddd\\events\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFEA0B36-674E-4168-BBE3-11F203EE9B76}|Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\infrostryctyr\\todopersistence\\todopersistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BFEA0B36-674E-4168-BBE3-11F203EE9B76}|Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj|solutionrelative:models\\infrostryctyr\\todopersistence\\todopersistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\abstractions\\features\\itaskdeletefeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\abstractions\\features\\itaskdeletefeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\features\\resultrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\features\\resultrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF14F836-932F-459B-AF66-9F462FFF897F}|View\\ToDoView\\ToDoView.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\view\\todoview\\abstraction\\view\\iview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF14F836-932F-459B-AF66-9F462FFF897F}|View\\ToDoView\\ToDoView.csproj|solutionrelative:view\\todoview\\abstraction\\view\\iview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2CC53A9-51C8-45D4-8031-00C1685BD63B}|Controles\\ToDoControles\\ToDoControles.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\controles\\todocontroles\\todocontroles\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2CC53A9-51C8-45D4-8031-00C1685BD63B}|Controles\\ToDoControles\\ToDoControles.csproj|solutionrelative:controles\\todocontroles\\todocontroles\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3D5C312-AEE6-490A-9EAC-CC699588AEB4}|Models\\Core\\ToDo.Domain\\ToDo.Domain.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.domain\\exeption\\emptydomainexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3D5C312-AEE6-490A-9EAC-CC699588AEB4}|Models\\Core\\ToDo.Domain\\ToDo.Domain.csproj|solutionrelative:models\\core\\todo.domain\\exeption\\emptydomainexeption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\todo.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\todo.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\ddd\\repositories\\irepositoryreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|solutionrelative:ddd\\repositories\\irepositoryreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\ddd\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A1867B-6B54-D2C6-E714-606EB89ADAF1}|DDD\\DDD.csproj|solutionrelative:ddd\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|c:\\users\\studentintel.top\\desktop\\todolist\\models\\core\\todo.application\\provides\\timeprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB366E01-2A96-4966-82EB-64AE2C6F630A}|Models\\Core\\ToDo.Application\\ToDo.Application.csproj|solutionrelative:models\\core\\todo.application\\provides\\timeprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditForm.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\EditForm.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Forms\\EditForm.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\EditForm.cs",
+              "RelativeToolTip": "ToDoWinForms\\Forms\\EditForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T16:00:23.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskForms.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\TaskForms.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Forms\\TaskForms.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\TaskForms.cs",
+              "RelativeToolTip": "ToDoWinForms\\Forms\\TaskForms.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:32:07.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskEntity.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Domain\\Entity\\TaskEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Domain\\Entity\\TaskEntity.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Domain\\Entity\\TaskEntity.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Domain\\Entity\\TaskEntity.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAjwBwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:23:09.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskControl.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Control\\TaskControl.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Control\\TaskControl.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Control\\TaskControl.cs",
+              "RelativeToolTip": "ToDoWinForms\\Control\\TaskControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:20:57.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskForms.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\TaskForms.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Forms\\TaskForms.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\TaskForms.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ToDoWinForms\\Forms\\TaskForms.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:32:37.284Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskForms.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\TaskForms.Designer.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Forms\\TaskForms.Designer.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\TaskForms.Designer.cs",
+              "RelativeToolTip": "ToDoWinForms\\Forms\\TaskForms.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:42:47.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskGetAllFeature.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Features\\TaskGetAllFeature.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Features\\TaskGetAllFeature.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Features\\TaskGetAllFeature.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Features\\TaskGetAllFeature.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAjwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:51:26.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ITaskView.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\View\\ToDoView\\Abstraction\\View\\ITaskView.cs",
+              "RelativeDocumentMoniker": "View\\ToDoView\\Abstraction\\View\\ITaskView.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\View\\ToDoView\\Abstraction\\View\\ITaskView.cs",
+              "RelativeToolTip": "View\\ToDoView\\Abstraction\\View\\ITaskView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:22:32.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITaskGetAllFeature.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskGetAllFeature.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskGetAllFeature.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskGetAllFeature.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskGetAllFeature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:57:16.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskControl.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Control\\TaskControl.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Control\\TaskControl.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Control\\TaskControl.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ToDoWinForms\\Control\\TaskControl.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:20:54.275Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddForm.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\AddForm.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Forms\\AddForm.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\AddForm.cs",
+              "RelativeToolTip": "ToDoWinForms\\Forms\\AddForm.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T15:12:50.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ServicesStartupExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\ServicesStartupExtensions.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Startup\\ServicesStartupExtensions.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\ServicesStartupExtensions.cs",
+              "RelativeToolTip": "ToDoWinForms\\Startup\\ServicesStartupExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T16:09:06.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StartupExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\StartupExtensions.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Startup\\StartupExtensions.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\StartupExtensions.cs",
+              "RelativeToolTip": "ToDoWinForms\\Startup\\StartupExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:43:39.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ViewStartupExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\ViewStartupExtensions.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Startup\\ViewStartupExtensions.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\ViewStartupExtensions.cs",
+              "RelativeToolTip": "ToDoWinForms\\Startup\\ViewStartupExtensions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T16:12:33.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Program.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Program.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Program.cs",
+              "RelativeToolTip": "ToDoWinForms\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:30:45.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskControl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Control\\TaskControl.Designer.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Control\\TaskControl.Designer.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Control\\TaskControl.Designer.cs",
+              "RelativeToolTip": "ToDoWinForms\\Control\\TaskControl.Designer.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAqwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:31:10.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\AddForm.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Forms\\AddForm.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\AddForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ToDoWinForms\\Forms\\AddForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T15:18:14.385Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\EditForm.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Forms\\EditForm.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\EditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "ToDoWinForms\\Forms\\EditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T15:46:58.926Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\AddForm.Designer.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Forms\\AddForm.Designer.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Forms\\AddForm.Designer.cs",
+              "RelativeToolTip": "ToDoWinForms\\Forms\\AddForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T15:12:51.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TaskCreateFeature.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Features\\TaskCreateFeature.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Features\\TaskCreateFeature.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Features\\TaskCreateFeature.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Features\\TaskCreateFeature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T16:05:15.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ITaskCreateFeature.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskCreateFeature.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskCreateFeature.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskCreateFeature.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskCreateFeature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T16:07:28.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ResultT.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Results\\ResultT.cs",
+              "RelativeDocumentMoniker": "Results\\ResultT.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Results\\ResultT.cs",
+              "RelativeToolTip": "Results\\ResultT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TaskFactory.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Factories\\TaskFactory.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Factories\\TaskFactory.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Factories\\TaskFactory.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Factories\\TaskFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T14:36:57.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TaskGetAll.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskGetAll.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Servises\\TaskGetAll.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskGetAll.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Servises\\TaskGetAll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:46:21.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ITaskGetAll.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskGetAll.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskGetAll.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskGetAll.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskGetAll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:55:15.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Results\\Result.cs",
+              "RelativeDocumentMoniker": "Results\\Result.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Results\\Result.cs",
+              "RelativeToolTip": "Results\\Result.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwBsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T14:14:41.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ResultHandler.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Features\\ResultHandler.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Features\\ResultHandler.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Features\\ResultHandler.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Features\\ResultHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAArwBcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T16:06:33.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ResultError.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Results\\ResultError.cs",
+              "RelativeDocumentMoniker": "Results\\ResultError.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Results\\ResultError.cs",
+              "RelativeToolTip": "Results\\ResultError.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Infrostryctyr\\ToDoPersistence\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "Models\\Infrostryctyr\\ToDoPersistence\\Repositories\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Infrostryctyr\\ToDoPersistence\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "Models\\Infrostryctyr\\ToDoPersistence\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:39:16.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Infrostryctyr\\ToDoPersistence\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Models\\Infrostryctyr\\ToDoPersistence\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Infrostryctyr\\ToDoPersistence\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "Models\\Infrostryctyr\\ToDoPersistence\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:54:12.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ResultErrorTypes.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Results\\ResultErrorTypes.cs",
+              "RelativeDocumentMoniker": "Results\\ResultErrorTypes.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Results\\ResultErrorTypes.cs",
+              "RelativeToolTip": "Results\\ResultErrorTypes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ITaskFactory.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Factories\\ITaskFactory.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Abstractions\\Factories\\ITaskFactory.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Factories\\ITaskFactory.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Abstractions\\Factories\\ITaskFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T14:37:13.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "applicationUpseting.json",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\applicationUpseting.json",
+              "RelativeDocumentMoniker": "ToDoWinForms\\applicationUpseting.json",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\applicationUpseting.json",
+              "RelativeToolTip": "ToDoWinForms\\applicationUpseting.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-14T14:34:05.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RepositoryStartupExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\RepositoryStartupExtensions.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Startup\\RepositoryStartupExtensions.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\RepositoryStartupExtensions.cs",
+              "RelativeToolTip": "ToDoWinForms\\Startup\\RepositoryStartupExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:53:03.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FactoriesStartupExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\FactoriesStartupExtensions.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Startup\\FactoriesStartupExtensions.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\FactoriesStartupExtensions.cs",
+              "RelativeToolTip": "ToDoWinForms\\Startup\\FactoriesStartupExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:49:54.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FeatureStartupExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\FeatureStartupExtensions.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Startup\\FeatureStartupExtensions.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\FeatureStartupExtensions.cs",
+              "RelativeToolTip": "ToDoWinForms\\Startup\\FeatureStartupExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T16:05:06.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ProviderStartupExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\ProviderStartupExtensions.cs",
+              "RelativeDocumentMoniker": "ToDoWinForms\\Startup\\ProviderStartupExtensions.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\ToDoWinForms\\Startup\\ProviderStartupExtensions.cs",
+              "RelativeToolTip": "ToDoWinForms\\Startup\\ProviderStartupExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:36:46.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TaskCheckIsComplitedDelegated.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\View\\ToDoView\\Abstraction\\Delegates\\TaskCheckIsComplitedDelegated.cs",
+              "RelativeDocumentMoniker": "View\\ToDoView\\Abstraction\\Delegates\\TaskCheckIsComplitedDelegated.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\View\\ToDoView\\Abstraction\\Delegates\\TaskCheckIsComplitedDelegated.cs",
+              "RelativeToolTip": "View\\ToDoView\\Abstraction\\Delegates\\TaskCheckIsComplitedDelegated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:45:38.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TaskDeletedDelegate.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\View\\ToDoView\\Abstraction\\Delegates\\TaskDeletedDelegate.cs",
+              "RelativeDocumentMoniker": "View\\ToDoView\\Abstraction\\Delegates\\TaskDeletedDelegate.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\View\\ToDoView\\Abstraction\\Delegates\\TaskDeletedDelegate.cs",
+              "RelativeToolTip": "View\\ToDoView\\Abstraction\\Delegates\\TaskDeletedDelegate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:26:28.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TaskEditClickedDelegated.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\View\\ToDoView\\Abstraction\\Delegates\\TaskEditClickedDelegated.cs",
+              "RelativeDocumentMoniker": "View\\ToDoView\\Abstraction\\Delegates\\TaskEditClickedDelegated.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\View\\ToDoView\\Abstraction\\Delegates\\TaskEditClickedDelegated.cs",
+              "RelativeToolTip": "View\\ToDoView\\Abstraction\\Delegates\\TaskEditClickedDelegated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:28:28.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "NotFoundedApplicationExeption.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Exeptions\\NotFoundedApplicationExeption.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Exeptions\\NotFoundedApplicationExeption.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Exeptions\\NotFoundedApplicationExeption.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Exeptions\\NotFoundedApplicationExeption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T14:13:40.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TaskChangeReadly.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskChangeReadly.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Servises\\TaskChangeReadly.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskChangeReadly.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Servises\\TaskChangeReadly.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:58:36.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ResultExeption.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Results\\ResultExeption.cs",
+              "RelativeDocumentMoniker": "Results\\ResultExeption.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Results\\ResultExeption.cs",
+              "RelativeToolTip": "Results\\ResultExeption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "TaskUpdatingService.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskUpdatingService.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Servises\\TaskUpdatingService.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskUpdatingService.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Servises\\TaskUpdatingService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBZwCcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:47:56.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ITaskRepositori.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Repositories\\ITaskRepositori.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Abstractions\\Repositories\\ITaskRepositori.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Repositories\\ITaskRepositori.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Abstractions\\Repositories\\ITaskRepositori.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:53:57.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TaskDeletionService.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskDeletionService.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Servises\\TaskDeletionService.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskDeletionService.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Servises\\TaskDeletionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T14:02:40.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "TaskDelited.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskDelited.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Servises\\TaskDelited.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskDelited.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Servises\\TaskDelited.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ITaskChangeReadly.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskChangeReadly.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskChangeReadly.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskChangeReadly.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskChangeReadly.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:58:52.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Infrostryctyr\\ToDoPersistence\\Contexts\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\Infrostryctyr\\ToDoPersistence\\Contexts\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Infrostryctyr\\ToDoPersistence\\Contexts\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Models\\Infrostryctyr\\ToDoPersistence\\Contexts\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "TaskCreationService.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskCreationService.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Servises\\TaskCreationService.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Servises\\TaskCreationService.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Servises\\TaskCreationService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBZwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ITaskUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskUpdate.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskUpdate.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskUpdate.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:59:07.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ITaskCreationService.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskCreationService.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskCreationService.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskCreationService.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskCreationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:59:40.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ITaskDelited.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskDelited.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskDelited.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskDelited.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Abstractions\\Services\\ITaskDelited.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:59:05.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ValueObject.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Primitives\\ValueObject.cs",
+              "RelativeDocumentMoniker": "DDD\\Primitives\\ValueObject.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Primitives\\ValueObject.cs",
+              "RelativeToolTip": "DDD\\Primitives\\ValueObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:54:47.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "DomainEvent.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Events\\DomainEvent.cs",
+              "RelativeDocumentMoniker": "DDD\\Events\\DomainEvent.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Events\\DomainEvent.cs",
+              "RelativeToolTip": "DDD\\Events\\DomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T13:55:49.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AggregateRoot.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Primitives\\AggregateRoot.cs",
+              "RelativeDocumentMoniker": "DDD\\Primitives\\AggregateRoot.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Primitives\\AggregateRoot.cs",
+              "RelativeToolTip": "DDD\\Primitives\\AggregateRoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Primitives\\Entity.cs",
+              "RelativeDocumentMoniker": "DDD\\Primitives\\Entity.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Primitives\\Entity.cs",
+              "RelativeToolTip": "DDD\\Primitives\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DomainExeption.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Domain\\Exeption\\DomainExeption.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Domain\\Exeption\\DomainExeption.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Domain\\Exeption\\DomainExeption.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Domain\\Exeption\\DomainExeption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:53:45.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ITaskDeleteFeature.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskDeleteFeature.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskDeleteFeature.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskDeleteFeature.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Abstractions\\Features\\ITaskDeleteFeature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T16:07:29.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ToDoPersistence.csproj",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj",
+              "RelativeDocumentMoniker": "Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj",
+              "RelativeToolTip": "Models\\Infrostryctyr\\ToDoPersistence\\ToDoPersistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-29T13:26:07.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "ResultRequest.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Features\\ResultRequest.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Features\\ResultRequest.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Features\\ResultRequest.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Features\\ResultRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T16:07:33.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IView.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\View\\ToDoView\\Abstraction\\View\\IView.cs",
+              "RelativeDocumentMoniker": "View\\ToDoView\\Abstraction\\View\\IView.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\View\\ToDoView\\Abstraction\\View\\IView.cs",
+              "RelativeToolTip": "View\\ToDoView\\Abstraction\\View\\IView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:22:07.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Dtos\\TaskDto.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Dtos\\TaskDto.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Dtos\\TaskDto.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Dtos\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T14:44:47.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Controles\\ToDoControles\\ToDoControles\\TaskController.cs",
+              "RelativeDocumentMoniker": "Controles\\ToDoControles\\ToDoControles\\TaskController.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Controles\\ToDoControles\\ToDoControles\\TaskController.cs",
+              "RelativeToolTip": "Controles\\ToDoControles\\ToDoControles\\TaskController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwBcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:06:45.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "EmptyDomainExeption.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Domain\\Exeption\\EmptyDomainExeption.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Domain\\Exeption\\EmptyDomainExeption.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Domain\\Exeption\\EmptyDomainExeption.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Domain\\Exeption\\EmptyDomainExeption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T15:53:46.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ToDo.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\ToDo.Application.csproj",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\ToDo.Application.csproj",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\ToDo.Application.csproj",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\ToDo.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-29T14:44:16.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IRepositoryReader.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Repositories\\IRepositoryReader.cs",
+              "RelativeDocumentMoniker": "DDD\\Repositories\\IRepositoryReader.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Repositories\\IRepositoryReader.cs",
+              "RelativeToolTip": "DDD\\Repositories\\IRepositoryReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "DDD\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\DDD\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "DDD\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "TimeProvider.cs",
+              "DocumentMoniker": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Provides\\TimeProvider.cs",
+              "RelativeDocumentMoniker": "Models\\Core\\ToDo.Application\\Provides\\TimeProvider.cs",
+              "ToolTip": "C:\\Users\\StudentIntel.TOP\\Desktop\\ToDolist\\Models\\Core\\ToDo.Application\\Provides\\TimeProvider.cs",
+              "RelativeToolTip": "Models\\Core\\ToDo.Application\\Provides\\TimeProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T13:26:07.099Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

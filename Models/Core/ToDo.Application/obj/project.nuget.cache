@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "jyql/NWzKVA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\s9nd\\Desktop\\ToDoshka\\Models\\Core\\ToDo.Application\\ToDo.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\s9nd\\.nuget\\packages\\mediatr\\8.0.2\\mediatr.8.0.2.nupkg.sha512",
+    "C:\\Users\\s9nd\\.nuget\\packages\\system.text.json\\8.0.5\\system.text.json.8.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

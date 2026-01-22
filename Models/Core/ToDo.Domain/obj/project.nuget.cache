@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "zM9q0qd4VeE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\s9nd\\Desktop\\ToDoshka\\Models\\Core\\ToDo.Domain\\ToDo.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\s9nd\\.nuget\\packages\\system.text.json\\8.0.5\\system.text.json.8.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}
